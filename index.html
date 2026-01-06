@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super Speciality Hospital | Best Healthcare Hospital in India</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link
+    rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    />
+  </head>
+
+  <body id="top">
+    <a id="page-top"></a>
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+      <div class="header-left">
+        <img src="images/logo.png" class="logo" />
+      </div>
+
+      <nav class="header-nav" id="headerNav">
+        <a href="#home">Home</a>
+        <a href="#Facility">Facility</a>
+        <a href="#doctors">Doctor</a>
+        <a href="#department">Department</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+
+      <div class="header-right">
+        <button class="feedback-btn">
+          <span class="icon">💬</span>
+          <span class="text">Feedback</span>
+        </button>
+        <button class="call-btn">📞 Request Call Back</button>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </div>
+    </header>
+
+    <!-- ================= PAGE CONTENT ================= -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <h1>
+            Feel Better About <br />
+            <span>Finding HealthCare</span>
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Id, vitae
+            ex! Fuga similique repudiandae molestiae libero.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#" class="btn btn-dark">
+              <i class="fas fa-search"></i> Find Doctor's
+            </a>
+            <a href="#" class="btn btn-dark">
+              <i class="fas fa-check-circle"></i> Book Appointment
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/main-bg.png" alt="Doctor" id="doctor-img" />
+          <div class="heart-icon"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--================== Model Care Section =============== -->
+    <section id="department" class="dept-section">
+      <div class="dept-header">
+        <span class="top-label">Our Department</span>
+        <h2 class="dept-title">
+          We have all <span class="highlight">Department</span>
+        </h2>
+        <p class="dept-subtitle">
+          Dermatologists have problems with your skin, hair, nails? ·
+          Endocrinologists these are experts on hormones and metabolism.
+        </p>
+      </div>
+
+      <div class="dept-grid">
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-wheelchair"></i></div>
+          <h3>Crutches</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-x-ray"></i></div>
+          <h3>X-ray</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-heartbeat"></i></div>
+          <h3>Pulmonary</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-lungs"></i></div>
+          <h3>Cardiology</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-tooth"></i></div>
+          <h3>Dental Care</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-brain"></i></div>
+          <h3>Neurology</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-syringe"></i></div>
+          <h3>Medical</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-bone"></i></div>
+          <h3>Orthopedic</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-tint"></i></div>
+          <h3>Blood Bank</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-accessible-icon"></i></div>
+          <h3>Surgical</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-baby"></i></div>
+          <h3>Nursing</h3>
+        </div>
+        <div class="dept-card">
+          <div class="icon-circle"><i class="fas fa-head-side-virus"></i></div>
+          <h3>Psychiatry</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section id="Facility" class="services-section">
+      <div class="service-header">
+        <div class="header-left">
+          <span class="sub-title">Our Services</span>
+          <h2 class="section-title">High Quality Services For You</h2>
+        </div>
+        <div class="header-right">
+          <div class="slider-btns">
+            <button class="prev-btn">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="next-btn">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-viewport">
+        <div class="slider-track">
+          <div class="service-card dental">
+            <div class="icon-box">
+              <i class="fas fa-tooth"></i>
+            </div>
+            <h3>Dental Care</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem
+              ullam perspiciatis impedit consequuntur
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+
+          <div class="service-card eye active-card">
+            <div class="icon-box">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3>Eye Care</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem
+              ullam perspiciatis impedit consequuntur
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+
+          <div class="service-card skin">
+            <div class="icon-box">
+              <i class="fas fa-smile"></i>
+            </div>
+            <h3>Skin Care</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem
+              ullam perspiciatis impedit consequuntur
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+
+          <div class="service-card surgery">
+            <div class="icon-box">
+              <i class="fas fa-user-md"></i>
+            </div>
+            <h3>Surgery</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem
+              ullam perspiciatis impedit consequuntur
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+
+          <div class="service-card cardiology">
+            <div class="icon-box">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <h3>Cardiology</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem
+              ullam perspiciatis impedit consequuntur
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-info">
+        <p>
+          Contact Us For Need Any Help And Services
+          <a href="#">Let's get Started</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= OUR EXPERT SECTIONS ================== -->
+    <section id="doctors" class="specialist-section">
+      <div class="section-header">
+        <h2 class="title">Meet Our Specialist</h2>
+        <p class="subtitle">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+      </div>
+
+      <div class="specialist-container">
+        <div class="specialist-track">
+          <div class="doctor-card">
+            <div class="img-box">
+              <img src="images/doctors/d2.png" alt="Dr. Paradox Alex" />
+              <div class="social-overlay">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <h3>Dr. Paradox Alex</h3>
+              <span>Skin Specialist</span>
+            </div>
+          </div>
+
+          <div class="doctor-card">
+            <div class="img-box">
+              <img src="images/doctors/d3.png" alt="Dr. Paradox Alex" />
+              <div class="social-overlay">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <h3>Dr. Maria Doe</h3>
+              <span>Cardiologist</span>
+            </div>
+          </div>
+
+          <div class="doctor-card">
+            <div class="img-box">
+              <img src="images/doctors/d4.png" alt="Dr. Paradox Alex" />
+              <div class="social-overlay">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <h3>Dr. John Smith</h3>
+              <span>Neurologist</span>
+            </div>
+          </div>
+
+          <div class="doctor-card">
+            <div class="img-box">
+              <img src="images/doctors/d5.png" alt="Dr. Paradox Alex" />
+              <div class="social-overlay">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <h3>Dr. Paradox Alex</h3>
+              <span>Skin Specialist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pagination-dots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+    </section>
+
+    <!-- =================Patient Stories======================= -->
+    <section class="patient-stories">
+      <h2 class="section-title">Our Patient Stories</h2>
+
+      <div class="stories-grid">
+        <!-- LEFT SMALL -->
+        <div class="story-card small">
+          <img src="images/patient/patentimg1.jpg" alt="" />
+          <div class="overlay">
+            <span class="play-btn">▶</span>
+            <h4>Early Detection In Breast Cancer Saved Life</h4>
+            <p>Pratibha Devi’s</p>
+          </div>
+        </div>
+
+        <!-- LEFT STACK -->
+        <div class="story-stack">
+          <div class="story-card small">
+            <img src="images/patient/patentimg2.jpg" alt="" />
+            <div class="overlay">
+              <span class="play-btn">▶</span>
+              <h4>"The Preferred Consultant for Women's Health</h4>
+              <p>Rani Tiwari</p>
+            </div>
+          </div>
+
+          <div class="story-card small">
+            <img src="images/patient/patentimg2.jpg" alt="" />
+            <div class="overlay">
+              <span class="play-btn">▶</span>
+              <h4>Heart Valve Surgery</h4>
+              <p>Surender Kumar Jain</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENTER BIG -->
+        <div class="story-card large">
+          <img src="images/patient/patentimg4.jpg" alt="" />
+          <div class="overlay center">
+            <span class="play-btn big">▶</span>
+            <h4>Successful Treatment of a Sudden Major Heart Attack</h4>
+            <p>Ved Prakash Mishra</p>
+          </div>
+        </div>
+
+        <!-- RIGHT STACK -->
+        <div class="story-stack">
+          <div class="story-card small">
+            <img src="images/patient/patentimg9.jpg" alt="" />
+            <div class="overlay">
+              <span class="play-btn">▶</span>
+              <h4>Knee Replacement</h4>
+              <p>Madhuri Lal</p>
+            </div>
+          </div>
+
+          <div class="story-card small">
+            <img src="images/patient/patentimg6.jpg" alt="" />
+            <div class="overlay">
+              <span class="play-btn">▶</span>
+              <h4>Cancer Patient - Mr. Kesri</h4>
+              <p>Shyam Sundar Kesari</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT SMALL -->
+        <div class="story-card small">
+          <img src="images/patient/3.7.webp" alt="" />
+          <div class="overlay">
+            <span class="play-btn">▶</span>
+            <h4>Mother Saves Daughter By Donating A Kidney</h4>
+            <p>Ms Paluk Sunger</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="view-all">
+        View All Patients Stories <span>›</span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="about-medanta">
+      <div class="about-container">
+        <!-- LEFT : TREE + TEXT -->
+        <div class="about-left">
+          <div class="tree-bg"></div>
+          <img src="images/aboutimage/aboutimg.jpg" alt="" />
+        </div>
+
+        <!-- RIGHT : CONTENT -->
+        <div class="about-right">
+          <h2>About CarePulse</h2>
+
+          <p>
+            About CarePulse, one of the nation’s largest multi-speciality
+            tertiary care providers, was founded with a singular mission: to
+            deliver advanced yet affordable medical services to every patient.
+            Under the vision of world-renowned medical experts, we bridge the
+            gap between world-class healthcare and accessibility. Our commitment
+            to excellence is proven by our legacy. Best Private Hospital in
+            India. Furthermore, CarePulse is proud to be featured in the Top 250
+            Global Hospitals list by Newsweek, marking our place as a leader in
+            international healthcare standards.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="contact-section">
+      <div class="contact-overlay">
+        <h2>Contact Us</h2>
+        <p class="contact-sub">
+          We would love to hear from you! Please fill in the required details
+          and our team will get in touch with you.
+        </p>
+
+        <div class="contact-wrapper">
+          <!-- LEFT MAP BOX -->
+          <div class="contact-left map-box">
+            <iframe
+              src="https://www.google.com/maps?q=Jay%20Prabha%20Medanta%20Super%20Speciality%20Hospital%20Patna&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+            >
+            </iframe>
+          </div>
+
+          <!-- RIGHT FORM BOX -->
+          <div class="contact-right">
+            <!-- TABS -->
+            <div class="contact-tabs">
+              <button class="tab">Feedback</button>
+            </div>
+
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Name *</label>
+                  <input type="text" placeholder="Enter Your Name" />
+                </div>
+                <div class="form-group">
+                  <label>E-mail *</label>
+                  <input type="email" placeholder="Enter Your E-mail" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Mobile No. *</label>
+                  <input type="text" placeholder="Enter Your Phone Number" />
+                </div>
+                <div class="form-group">
+                  <label>Subject</label>
+                  <input type="Subject" placeholder="subject." />
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label>Your Message *</label>
+                <textarea placeholder="Enter Your Message Here"></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- LEFT -->
+        <div class="footer-left">
+          <p>
+            CarePulse Hospital is dedicated to delivering world-class healthcare
+            through our team of highly skilled and experienced specialists. By
+            combining sophisticated infrastructure with cutting-edge medical
+            technology, we ensure that premium healthcare remains affordable and
+            accessible to every patient. At CarePulse, your health is our
+            heartbeat.
+          </p>
+        </div>
+
+        <!-- MIDDLE -->
+        <div class="footer-right">
+          <h3>NAVIGATION</h3>
+          <ul>
+            <li>✔ Home</li>
+            <li>✔ Facility</li>
+            <li>✔ About Us</li>
+            <li>✔ Doctor</li>
+            <li>✔ Department</li>
+            <li>✔ Contact Us</li>
+          </ul>
+        </div>
+
+        <!-- RIGHT (NEW APP SECTION) -->
+        <div class="footer-app">
+          <h3>Download Our App</h3>
+
+          <p class="app-text">
+            Download our eCLINIC App to book <br />your appointments at your
+            finger tips
+          </p>
+
+          <!-- Google Play -->
+          <a target="_blank" class="store-btn">
+            <i class="fa-brands fa-google-play"></i>
+            <span>Get it on Google Play</span>
+          </a>
+
+          <!-- App Store -->
+          <a target="_blank" class="store-btn">
+            <i class="fa-brands fa-apple"></i>
+            <span>Get it on the App Store</span>
+          </a>
+
+          <!-- Emergency -->
+          <a href="tel:1068" class="emergency-btn">
+            <i class="fa-solid fa-bell"></i> Emergency 1068
+          </a>
+        </div>
+      </div>
+
+      <!-- SOCIAL ICONS -->
+      <div class="footer-social">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+
+      <!-- COPYRIGHT -->
+      <div class="footer-bottom">
+        <p>Copyright © 2025 carepulse . All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
